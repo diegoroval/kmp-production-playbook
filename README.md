@@ -27,6 +27,7 @@ Cada tema responde lo mismo, en este orden:
 - [Guía de code review](docs/handbook/code-review.md)
 - [Estrategia de testing](docs/handbook/testing.md)
 - [Ramas y commits](docs/handbook/ramas-y-commits.md)
+- [Cómo desarrollo con IA](docs/handbook/desarrollo-con-ia.md)
 - [Decisiones de arquitectura (ADRs)](docs/adr/)
 
 ## Tech radar
