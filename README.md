@@ -17,7 +17,7 @@ Cada tema responde lo mismo, en este orden:
 |---|---|---|
 | 1 | [Almacenamiento seguro (Keystore / Keychain)](docs/temas/01-almacenamiento-seguro.md) | ✅ |
 | 2 | [Certificate pinning](docs/temas/02-certificate-pinning.md) | ✅ |
-| 3 | Autenticación OAuth2 + PKCE | 🔜 |
+| 3 | [Autenticación OAuth2 + PKCE](docs/temas/03-oauth-pkce.md) | ✅ |
 | 4 | Integridad del dispositivo (Play Integrity / App Attest) | 🔜 |
 | 5 | Crash reporting | 🔜 |
 | 6 | Logs estructurados, tracing y rendimiento | 🔜 |
